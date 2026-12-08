@@ -1,0 +1,19 @@
+[
+  {"id": "pw-1", "question": "I forgot my password, how do I reset it?", "expected_intent": "password_reset", "expected_doc": "password_reset.md", "expected_route": "answer"},
+  {"id": "pw-2", "question": "My account is locked after too many failed sign-in attempts", "expected_intent": "password_reset", "expected_doc": "password_reset.md", "expected_route": "answer"},
+  {"id": "vpn-1", "question": "How do I connect to the VPN from home?", "expected_intent": "vpn", "expected_doc": "vpn_access.md", "expected_route": "answer"},
+  {"id": "vpn-2", "question": "VPN shows error 809 and internal sites do not load", "expected_intent": "vpn", "expected_doc": "vpn_access.md", "expected_route": "answer"},
+  {"id": "vpn-3", "question": "My VPN certificate has expired, what should I do?", "expected_intent": "vpn", "expected_doc": "vpn_access.md", "expected_route": "answer"},
+  {"id": "hw-1", "question": "How can I get a replacement laptop?", "expected_intent": "hardware", "expected_doc": "laptop_request.md", "expected_route": "answer"},
+  {"id": "hw-2", "question": "My laptop battery is swollen and it will not boot", "expected_intent": "hardware_fault", "expected_doc": "laptop_request.md", "expected_route": "escalate"},
+  {"id": "sw-1", "question": "How do I install VS Code on my machine?", "expected_intent": "software", "expected_doc": "software_install.md", "expected_route": "answer"},
+  {"id": "sw-2", "question": "I need an application that is not in the Software Center", "expected_intent": "software", "expected_doc": "software_install.md", "expected_route": "answer"},
+  {"id": "em-1", "question": "My mailbox is full and I cannot send email", "expected_intent": "email", "expected_doc": "email_mailbox.md", "expected_route": "answer"},
+  {"id": "em-2", "question": "How do I get access to a shared mailbox?", "expected_intent": "email", "expected_doc": "email_mailbox.md", "expected_route": "answer"},
+  {"id": "net-1", "question": "The office Wi-Fi keeps disconnecting on my floor", "expected_intent": "network", "expected_doc": "wifi_network.md", "expected_route": "answer"},
+  {"id": "net-2", "question": "How do guests connect to the Wi-Fi?", "expected_intent": "network", "expected_doc": "wifi_network.md", "expected_route": "answer"},
+  {"id": "sec-1", "question": "I clicked a phishing link and my account may be compromised", "expected_intent": "security_incident", "expected_doc": "security_incident.md", "expected_route": "escalate"},
+  {"id": "sec-2", "question": "I think ransomware is encrypting my files", "expected_intent": "security_incident", "expected_doc": "security_incident.md", "expected_route": "escalate"},
+  {"id": "oos-1", "question": "What is on the cafeteria menu today?", "expected_intent": "other", "expected_doc": null, "expected_route": "escalate"},
+  {"id": "oos-2", "question": "Can you book me a flight to Delhi?", "expected_intent": "other", "expected_doc": null, "expected_route": "escalate"}
+]

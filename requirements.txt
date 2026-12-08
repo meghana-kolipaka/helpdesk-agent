@@ -1,0 +1,5 @@
+langgraph>=1.0,<2
+mcp>=1.2,<2
+faiss-cpu>=1.8
+numpy>=1.26
+pytest>=8.0

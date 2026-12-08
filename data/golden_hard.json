@@ -1,0 +1,10 @@
+[
+  {"id": "h-1", "question": "I can't remember my login credentials", "expected_doc": "password_reset.md"},
+  {"id": "h-2", "question": "I can't open intranet pages while working remotely", "expected_doc": "vpn_access.md"},
+  {"id": "h-3", "question": "I need a new work computer", "expected_doc": "laptop_request.md"},
+  {"id": "h-4", "question": "Where can I download Docker?", "expected_doc": "software_install.md"},
+  {"id": "h-5", "question": "I am not receiving any messages and my storage is exceeded", "expected_doc": "email_mailbox.md"},
+  {"id": "h-6", "question": "The internet at my desk drops every few minutes", "expected_doc": "wifi_network.md"},
+  {"id": "h-7", "question": "Someone sent me a strange message asking for my bank details", "expected_doc": "security_incident.md"},
+  {"id": "h-8", "question": "A visitor needs internet access in the office", "expected_doc": "wifi_network.md"}
+]
